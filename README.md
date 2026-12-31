@@ -21,8 +21,8 @@ npm run build
 npm run preview
 ```
 
-## GitHub Pages Deployment
-This repository includes `.github/workflows/pages.yml` and sets `base: './'` in `vite.config.ts`. To publish live:
+## GitHub Pages Deployment (Free — No GitHub Actions Required)
+The compiled static production bundle (`dist/`) is published to the `gh-pages` branch (with `.nojekyll` and relative `./assets/...` paths from `base: './'` in `vite.config.ts`). To publish live for free:
 1. Open repository **Settings > Pages**.
-2. Under **Build and deployment > Source**, select **GitHub Actions**.
-3. Push to `main` (or run the workflow manually from **Actions**).
+2. Under **Build and deployment > Source**, select **Deploy from a branch**.
+3. Select branch **`gh-pages`** and folder **`/ (root)`**, then click **Save**.
